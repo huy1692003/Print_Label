@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <connectionStrings>
+    <add name="ConnectionSQL" connectionString="Data Source=192.168.1.20;Initial Catalog=VietHungMES_Test;Persist Security Info=True;User ID=sa;Password=oneuser1!" />
+  </connectionStrings>
+  <appSettings>
+    <!-- Workstation Configuration -->
+    <!-- ZPL Configuration -->
+    <!-- The values base on 203 dpi-->
+    <add key="SQLServerIP" value="192.168.1.20" />
+    <add key="Darkness" value="15" />
+    <add key="LabelLeft" value="40" />
+    <add key="LabelTop" value="0" />
+    <add key="PrintWidth" value="1200" />
+    <add key="LabelLength" value="840" />
+    <!-- Printer Configuration-->
+    <!--<add key="PrinterName" value="PRINTER1"/>-->
+    <add key="PrinterAddress" value="192.168.2.1" />
+    <add key="PrinterPort" value="9100" />
+    <add key="Enable_Login" value="false" />
+    <add key="ClientSettingsProvider.ServiceUri" value="" />
+  </appSettings>
+  <startup>
+    <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.8" />
+  </startup>
+  <system.web>
+    <membership defaultProvider="ClientAuthenticationMembershipProvider">
+      <providers>
+        <add name="ClientAuthenticationMembershipProvider" type="System.Web.ClientServices.Providers.ClientFormsAuthenticationMembershipProvider, System.Web.Extensions, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" serviceUri="" />
+      </providers>
+    </membership>
+    <roleManager defaultProvider="ClientRoleProvider" enabled="true">
+      <providers>
+        <add name="ClientRoleProvider" type="System.Web.ClientServices.Providers.ClientRoleProvider, System.Web.Extensions, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" serviceUri="" cacheTimeout="86400" />
+      </providers>
+    </roleManager>
+  </system.web>
+</configuration>
